@@ -119,6 +119,11 @@
     "string-width": ">=4.2.3",
     "minimatch": ">=9.0.7"
   },
+  "pnpm": {
+    "overrides": {
+      "esbuild": ">=0.28.1"
+    }
+  },
   "publishConfig": {
     "registry": "https://registry.npmjs.org"
   },
