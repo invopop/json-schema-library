@@ -108,7 +108,7 @@
   },
   "resolutions": {
     "braces": ">=3.0.3",
-    "cross-spawn": ">=7.0.6",
+    "cross-spawn": ">=7.1.2",
     "diff": ">=8.0.3",
     "json5": ">=2.2.3",
     "js-yaml": ">=4.1.1",
